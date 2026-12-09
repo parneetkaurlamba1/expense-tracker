@@ -1,0 +1,41 @@
+{
+  "transactions": [
+    {
+      "id": "1",
+      "title": "Monthly Salary",
+      "amount": 25000,
+      "type": "income",
+      "category": "Salary",
+      "date": "2026-12-01",
+      "description": "Monthly salary"
+    },
+    {
+      "id": "2",
+      "title": "Groceries",
+      "amount": 1500,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-12-02",
+      "description": "Monthly groceries"
+    },
+    {
+      "id": "3",
+      "title": "Shopping",
+      "amount": 2000,
+      "type": "expense",
+      "category": "Shopping",
+      "date": "2026-12-03",
+      "description": "Clothes shopping"
+    },
+    {
+      "id": "4",
+      "title": "Freelance Work",
+      "amount": 5000,
+      "type": "income",
+      "category": "Other",
+      "date": "2026-12-04",
+      "description": "Freelance payment"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
