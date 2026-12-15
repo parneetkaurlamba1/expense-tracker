@@ -8,7 +8,8 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "start:server": "json-server src/db.json --host 0.0.0.0 --port 10000"
+     "start:server": "json-server src/db.json --host 0.0.0.0 --port 10000",
+  "start": "npm run start:server"
   },
   "dependencies": {
     "react": "^19.0.0",
